@@ -1,0 +1,13 @@
+# Check workout readiness
+
+let rested = true;
+let injured = false;
+
+if rested and not injured {
+    print "Ready for workout";
+    exercise "Bench Press" 3 sets 10 reps 95 lbs;
+} else {
+    print "Sorry, rest day";
+}
+
+summary;

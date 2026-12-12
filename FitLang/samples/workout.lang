@@ -1,0 +1,9 @@
+# Basic workout program
+
+print "Upper Body Workout";
+
+exercise "Bench Press" 3 sets 10 reps 95 lbs;
+exercise "Bicep Curls" 3 sets 12 reps 20 lbs;
+exercise "Shoulder Press" 3 sets 10 reps 30 lbs;
+
+summary;

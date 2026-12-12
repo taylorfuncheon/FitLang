@@ -1,0 +1,14 @@
+# Repeat a workout circuit three times
+
+let round = 1;
+
+while round <= 3 {
+    print round;
+
+    exercise "Squats" 1 sets 10 reps 100 lbs;
+    exercise "Bicep Curls" 1 sets 12 reps 20 lbs;
+
+    let round = round + 1;
+}
+
+summary;

@@ -1,0 +1,13 @@
+# Determine workout intensity
+
+let weight = 135;
+
+if weight >= 100 {
+    print "Heavy workout";
+    exercise "Squats" 3 sets 8 reps weight lbs;
+} else {
+    print "Light workout";
+    exercise "Squats" 3 sets 12 reps weight lbs;
+}
+
+summary;

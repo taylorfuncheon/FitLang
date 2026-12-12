@@ -1,0 +1,12 @@
+# Increasing strength weight
+
+let weight = 100;
+let increase = 10;
+
+exercise "Squats" 3 sets 10 reps weight lbs;
+
+let weight = weight + increase;
+
+exercise "Squats" 3 sets 10 reps weight lbs;
+
+summary;
