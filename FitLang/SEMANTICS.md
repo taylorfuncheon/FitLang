@@ -62,3 +62,46 @@ Invalid exercise name types
 FitLang doesn't support functions, separate variable scopes, and it doesn't saving workout history between separate program runs.
 
 Sets and reps do accept decimal values.
+
+## Examples of Language Behavior
+
+### Arithmetic
+
+```
+print 2 + 3 * 4;
+```
+
+Output: 14
+
+### Short-Circuit Evaluation
+
+```
+print true or (10 / 0);
+```
+
+Output: true
+
+The second expression is not evaluated because
+the first value is already true so it doesn't need to.
+
+### Workout Volume
+
+```
+exercise "Squats" 3 sets 10 reps 100 lbs;
+summary;
+```
+
+Output:
+```
+Squats: 3000 lbs of volume
+Total workout volume: 3000 lbs
+```
+
+### Runtime Error
+
+```
+print weight;
+```
+
+This gives a runtime error if weight hasn't
+been defined.
