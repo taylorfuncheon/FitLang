@@ -4,6 +4,14 @@
 let, print, exercise, sets, reps, lbs, summary,
 true, false, and, or, not, if, else, while
 
+## Changes from the Starter Code
+The original supported variables, arithmetic,
+and print statements. I added strings, booleans, comparisons, logical operators,
+conditionals, and loops.
+
+I also added the exercise and summary commands to
+support workout tracking and volume calculations.
+
 ## Variables
 Variables are declared/updated using let.
 
