@@ -17,7 +17,7 @@ Output:
 
 '''
 Squats: 3000 lbs of volume
-Total workout voumeL 3000 lbs
+Total workout voumeL 4500 lbs
 '''
 
 ## How to Run It
