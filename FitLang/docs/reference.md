@@ -37,6 +37,8 @@ print 100 >= 50 and true;
 
 ## Conditionals
 ```
+let weight = 135;
+
 if weight >= 100 {
     print "Heavy workout";
 } else {
