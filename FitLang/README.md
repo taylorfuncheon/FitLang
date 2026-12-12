@@ -1,6 +1,6 @@
 # FitLang
 
-## About FitLand
+## About FitLang
 
 FitLang is a language that is designed for creating and tracking your workout. I chose this project because I am a collegiate athlete who started taking their workouts seriously about a year and a half ago.
 
